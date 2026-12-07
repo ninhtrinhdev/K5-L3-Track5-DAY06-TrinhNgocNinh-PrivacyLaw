@@ -1,2 +1,12 @@
 ma,rui_ro,loai,kha_nang,muc_hai,bien_phap,owner,kha_nang_sau,muc_hai_sau
-R1,Ảnh khuôn mặt bị lộ từ nhà cung cấp,LO_LOT,2,3,Hợp đồng xử lý dữ liệu; xóa ảnh sau 24 giờ,Trưởng vận hành tài xế,1,3
+R1,Ảnh khuôn mặt và căn cước bị lộ từ nhà cung cấp,LO_LOT,2,3,"Hợp đồng xử lý dữ liệu; FaceCheck xóa ảnh trong 24 giờ; chỉ gửi ảnh căn cước lần đầu; báo sự cố cho CaseCo trong 24 giờ",Trưởng nhóm Quản lý tài xế,1,3
+R2,"Ảnh, vector, GPS bị lộ từ kho tài xế hoặc bản sao lưu",LO_LOT,2,3,"Mã hóa khi lưu và truyền; chỉ người được duyệt mới xem; ghi nhật ký truy cập; bản sao lưu theo cùng thời hạn xóa",Trưởng khối Vận hành,1,3
+R3,Nhà cung cấp dùng ảnh tài xế để cải thiện mô hình,SAI_MUC_DICH,3,3,"Bỏ điều khoản dùng ảnh; hợp đồng cấm dùng ngoài việc xác thực, có quyền kiểm tra",Trưởng khối Vận hành,1,3
+R4,SDK lấy danh bạ và danh sách ứng dụng trên máy tài xế,THU_THUA,3,3,"Tắt thu thập trong cấu hình SDK trước khi ra mắt; xóa dữ liệu đã thu; kiểm lại mỗi bản phát hành",Trưởng đội ứng dụng đặt xe,1,2
+R5,"Ghi GPS cả khi không chở khách, theo dõi đời tư tài xế",THU_THUA,3,3,"Chỉ ghi từ lúc nhận cuốc tới lúc kết thúc chuyến; báo rõ trên app khi đang ghi",Trưởng đội ứng dụng đặt xe,1,2
+R6,Nhận diện sai làm tài khoản bị khóa oan,QUYET_DINH_TU_DONG,2,3,"Không khóa tự động hẳn: nhân viên xem lại trong 2 giờ, có cách xác thực thay thế; theo dõi tỷ lệ sai",Trưởng nhóm Quản lý tài xế,2,2
+R7,Điểm an toàn sai làm tài xế ít cuốc hoặc bị kỷ luật,QUYET_DINH_TU_DONG,3,3,"Không dùng điểm để xếp chuyến hay kỷ luật; chỉ dùng để thưởng; tài xế xem được cách tính và khiếu nại",Trưởng bộ phận Thưởng và kỷ luật tài xế,1,2
+R8,"Chuyển ảnh, căn cước, GPS sang Singapore khi chưa có hồ sơ",CHUYEN_NUOC_NGOAI,3,2,"Lập và nộp hồ sơ đánh giá tác động chuyển ra nước ngoài; hợp đồng với FaceCheck và dịch vụ đám mây",Trưởng khối Vận hành,1,2
+R9,Ảnh và GPS lưu không thời hạn,LUU_QUA_HAN,3,3,"Đặt lịch xóa tự động cho ảnh, vector, GPS và điểm; ghi bằng chứng xóa",Trưởng nhóm Quản lý tài xế,1,3
+R10,"Tài xế không biết bị thu gì, không biết khiếu nại ở đâu",KHONG_MINH_BACH,3,2,"Thông báo riêng trước khi bật; màn hình xem điểm và nút khiếu nại; kênh tại văn phòng",Trưởng nhóm Quản lý tài xế,1,2
+R11,"GPS hoặc cảm biến sai làm điểm sai, tài xế không sửa được",SAI_SOT,2,2,"Loại chuyến mất tín hiệu; cho tài xế yêu cầu xem lại và sửa điểm",Trưởng bộ phận Thưởng và kỷ luật tài xế,1,2

@@ -1,2 +1,6 @@
 ma,muc_dich,co_so,truong_can,can_cu,ghi_chu
-P1,Chống cho mượn tài khoản tài xế,,,,
+P1,Chống cho mượn tài khoản tài xế,THOA_THUAN,tai_xe_id;anh_khuon_mat;anh_cccd;vector_khuon_mat;ket_qua_khop;thoi_diem_quet,"Luật 91/2025, Điều 19 khoản 1 điểm d; Điều 31 khoản 4","Chỉ khi thỏa thuận hợp tác ghi rõ nghĩa vụ xác thực danh tính. Không dựa vào đồng ý ở màn hình C vì không tự nguyện. Cần Pháp chế xác nhận"
+P2,Chấm điểm an toàn lái xe để thưởng tháng,DONG_Y,tai_xe_id;toa_do_gps;toc_do;gia_toc;diem_an_toan,"Luật 91/2025, Điều 9; Điều 31 khoản 3","Chương trình tùy chọn: không tham gia vẫn nhận chuyến như thường. Chỉ ghi trong chuyến"
+P3,Đặt mức ưu tiên xếp chuyến theo điểm an toàn,KHONG_CO,diem_an_toan;muc_uu_tien,"Luật 91/2025, Điều 3 và Điều 9","Mục đích mới, không có trong thỏa thuận ban đầu, tự động làm giảm thu nhập. Chưa được làm"
+P4,Dùng điểm an toàn để kỷ luật tài xế,KHONG_CO,diem_an_toan,"Luật 91/2025, Điều 3 và Điều 9","Mục đích chỉ nhắc một câu, không có trong thỏa thuận ban đầu. Chưa được làm"
+P5,Nhà cung cấp dùng ảnh để cải thiện mô hình,KHONG_CO,anh_khuon_mat,"Luật 91/2025, Điều 3 và Điều 9","Mục đích của nhà cung cấp, không phải của CaseCo. Ảnh mặt khó coi là đã khử nhận dạng. Gạch khỏi hợp đồng"
